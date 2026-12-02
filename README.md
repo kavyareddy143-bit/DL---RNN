@@ -208,14 +208,15 @@ print(f'Actual Price: {actual_prices[-1]}')
 ## Training Loss Over Epochs Plot
 
 <img width="312" height="723" alt="image" src="https://github.com/user-attachments/assets/20c71d15-256e-4886-9086-64a2f2c4154b" />
-
+<img width="576" height="413" alt="image" src="https://github.com/user-attachments/assets/1e08d9bd-84df-4b22-8b4e-f1427f923a40" />
 
 ## True Stock Price, Predicted Stock Price vs time
-<img width="576" height="413" alt="image" src="https://github.com/user-attachments/assets/1e08d9bd-84df-4b22-8b4e-f1427f923a40" />
+<img width="962" height="627" alt="image" src="https://github.com/user-attachments/assets/0e9b0556-f977-43f5-bc38-0c3856e0cdc7" />
 
 
 ### Predictions
-<img width="962" height="627" alt="image" src="https://github.com/user-attachments/assets/0e9b0556-f977-43f5-bc38-0c3856e0cdc7" />
+
+<img width="236" height="43" alt="image" src="https://github.com/user-attachments/assets/5ce25fbc-5a16-485e-91d6-1477ec87fa2d" />
 
 ## RESULT
 Include your result here
